@@ -31,7 +31,7 @@
 
 ## 3. UI Overview
 
-[Air Curve Converter UI](global/ui.png)
+[UI](global/ui.png)
 
 ### 3.1 Import Config
 
@@ -124,13 +124,13 @@ Sample files are bundled in `aff/` inside the release zip.
    4. Untick "Use default" to enable it  
    5. Save or apply.
 
-   ![Grid settings](en/arc-grid.png)
+   ![Grid Settings](en/arc-grid.png)
 
 3. Verify the grid  
    1. In the left 🖊 **Toolbox** enable "Show Grid"; in "Palette" choose "Arc"  
    2. Click any blank area in the "Gameplay". If it matches the gray grid below, the grid is correct.
 
-   ![Grid check](en/arc-grid-check.png)
+   ![Grid Settings Check](en/arc-grid-check.png)
 
 4. (Optional) Draw smoother arcs  
    1. On the right panel click 🏳 **Events**  
