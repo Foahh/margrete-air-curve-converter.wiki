@@ -23,7 +23,7 @@
 ## 2. Quick Start
 
 1. In Margrete open `Extensions` → `Air Curve Converter`.  
-2. Use the main Air Curve Converter window to edit curves:  
+2. Use the Air Curve Converter window to edit curves:  
    * **Commit** – write only the currently selected curve(s) to the chart.  
    * **Commit All** – write every curve in one go.
 
