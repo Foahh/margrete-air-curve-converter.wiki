@@ -144,7 +144,7 @@ Sample files are bundled in `aff/` inside the release zip.
 * In Arcaea, a full circle is usually made of **four arcs** repeated in order:  
   `siso → sosi → siso → sosi`
 
-* To-be continued...
+* To-do...
 
 ### 4.4 Import into Margrete
 
