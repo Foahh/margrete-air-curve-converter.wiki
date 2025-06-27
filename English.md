@@ -18,16 +18,12 @@
 3. Launch Margrete → `Extensions` → `Manage Extensions`  
    In the extension manager tick `air_curve_conv.dll`, then click `Confirm`.
 
----
-
 ## 2. Quick Start
 
 1. In Margrete open `Extensions` → `Air Curve Converter`.  
 2. Use the Air Curve Converter window to edit curves:  
    * **Commit** – write only the currently selected curve(s) to the chart.  
    * **Commit All** – write every curve in one go.
-
----
 
 ## 3. UI Overview
 
@@ -96,8 +92,6 @@
 | **eX** | Horizontal easing mode                                                |
 | **y**  | Vertical position                                                     |
 | **eY** | Vertical easing mode                                                  |
-
----
 
 ## 4. Importing *.aff Files
 
