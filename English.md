@@ -38,7 +38,7 @@
 | **Import *.aff** | Choose an `*.aff` file to import (drag-and-drop works)  |
 | **Append**       | Enable append mode (import will be added, not replaced) |
 
-### 3.2 Convert Config
+### 3.2 Commit Config
 
 | Option       | Description                                                                                                                     |
 | ------------ | ------------------------------------------------------------------------------------------------------------------------------- |
@@ -70,10 +70,6 @@
 | ------ | -------------------------------- |
 | `+`    | Add a control point              |
 | `-`    | Delete selected control point(s) |
-| `Sort` | Sort all control points by time  |
-
-> [!IMPORTANT]  
-> Control points **must be ordered by time**, otherwise conversion will fail.
 
 ### 3.5 Edit Note
 
